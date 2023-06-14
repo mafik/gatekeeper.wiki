@@ -22,6 +22,7 @@
     - execve journalctl -fu gatekeeper
 3. Show greeting on STDOUT
 4. Check each network interface and classify into (WAN, LAN, IGNORE)
+    - also find a free subnet
 5. (if not configured) Configure the WAN interface with DHCP
 6. (if not configured) Configure the LAN interface with 10.0.0.1/16
 
