@@ -82,7 +82,7 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
   - [x] `execve journalctl -fu gatekeeper` after installation completes
 - [ ] Startup
   - [ ] Update `/opt/gatekeeper/` using embedded files
-  - [ ] Classify network interfaces into LAN / WAN / IGNORE
+  - [x] Classify network interfaces into LAN / WAN / IGNORE
   - [ ] Find a free private IP subnet
   - [ ] (if not configured) Configure WAN interface with DHCP
   - [ ] (if not configured) Configure LAN interface
