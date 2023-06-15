@@ -72,14 +72,14 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
 
 ## TODOs
 
-- [ ] Installation
+- [x] Installation
   - [ ] (optional) Function that restarts the current process as root (`execve sudo argv[0]`, also graphically - with something like `gksu`)
-  - [ ] Installation check (not running under `systemd` and no `PORTABLE` in env)
-  - [ ] Installation explainer & countdown
-  - [ ] Embed necessary files in the binary
-  - [ ] Extract embedded files during installation
-  - [ ] `systemctl enable --now /opt/gatekeeper/gatekeeper.service` during installation
-  - [ ] `execve journalctl -fu gatekeeper` after installation completes
+  - [x] Installation check (not running under `systemd` and no `PORTABLE` in env)
+  - [x] Installation explainer & countdown
+  - [x] Embed necessary files in the binary
+  - [x] Extract embedded files during installation
+  - [x] `systemctl enable --now /opt/gatekeeper/gatekeeper.service` during installation
+  - [x] `execve journalctl -fu gatekeeper` after installation completes
 - [ ] Startup
   - [ ] Update `/opt/gatekeeper/` using embedded files
   - [ ] Classify network interfaces into LAN / WAN / IGNORE
