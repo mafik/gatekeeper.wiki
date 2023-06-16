@@ -83,12 +83,12 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
 - [ ] Startup
   - [ ] Update `/opt/gatekeeper/` using embedded files
   - [x] Classify network interfaces into LAN / WAN / IGNORE
-  - [ ] Find a free private IP subnet
+  - [x] Find a free private IP subnet
   - [ ] (if not configured) Configure WAN interface with DHCP
-  - [ ] (if not configured) Configure LAN interface
-    - [ ] Assign IP & network mask
-    - [ ] Bring interface up
-    - [ ] Enable IP forwarding
+  - [x] (if not configured) Configure LAN interface
+    - [x] Assign IP & network mask
+    - [x] Bring interface up
+    - [x] Enable IP forwarding
     - [ ] Enable NAT masquerade
   - [x] Start DHCP, DNS & HTTP servers
   - [x] Notify systemd about completed startup
