@@ -89,7 +89,7 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
     - [x] Assign IP & network mask
     - [x] Bring interface up
     - [x] Enable IP forwarding
-    - [ ] Enable NAT masquerade
+    - [x] Enable NAT masquerade
   - [x] Start DHCP, DNS & HTTP servers
   - [x] Notify systemd about completed startup
   - [ ] Respond to watchdog pings
