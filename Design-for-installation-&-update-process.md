@@ -81,7 +81,6 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
   - [x] `systemctl enable --now /opt/gatekeeper/gatekeeper.service` during installation
   - [x] `execve journalctl -fu gatekeeper` after installation completes
 - [ ] Startup
-  - [ ] Update `/opt/gatekeeper/` using embedded files
   - [x] Classify network interfaces into LAN / WAN / IGNORE
   - [x] Find a free private IP subnet
   - [ ] (if not configured) Configure WAN interface with DHCP
@@ -92,7 +91,7 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
     - [x] Enable NAT masquerade
   - [x] Start DHCP, DNS & HTTP servers
   - [x] Notify systemd about completed startup
-  - [ ] Respond to watchdog pings
+  - [x] Respond to watchdog pings
 - [ ] Update
   - [ ] Functions for ECC crypto
   - [ ] Functions for AES crypto
