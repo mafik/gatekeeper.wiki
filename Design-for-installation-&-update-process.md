@@ -100,7 +100,7 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
   - [ ] Update server & code for the client
   - [ ] Schedule & periodically run updates
   - [ ] Replace own binary & restart after update
-- [ ] (Hacky, HTTPS-based) Update
+- [ ] (Hacky, HTTP-based) Update
   - [ ] Functions for ECC crypto
   - [ ] Functions for signing ELF files with ECC keys & verifying signatures
   - [ ] Well-known URL for distributing updates
