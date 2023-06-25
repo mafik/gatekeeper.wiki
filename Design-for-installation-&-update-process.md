@@ -92,11 +92,17 @@ Gatekeeper persists its own configuration by altering `/etc/systemd/system/gatek
   - [x] Start DHCP, DNS & HTTP servers
   - [x] Notify systemd about completed startup
   - [x] Respond to watchdog pings
-- [ ] Update
+- [ ] (Proper, mesh-based) Update
   - [ ] Functions for ECC crypto
   - [ ] Functions for AES crypto
   - [ ] Functions for signing ELF files with ECC keys & verifying signatures
   - [ ] Functions for secure communication
   - [ ] Update server & code for the client
+  - [ ] Schedule & periodically run updates
+  - [ ] Replace own binary & restart after update
+- [ ] (Hacky, HTTPS-based) Update
+  - [ ] Functions for ECC crypto
+  - [ ] Functions for signing ELF files with ECC keys & verifying signatures
+  - [ ] Well-known URL for distributing updates
   - [ ] Schedule & periodically run updates
   - [ ] Replace own binary & restart after update
